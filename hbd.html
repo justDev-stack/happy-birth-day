@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Happy Birthday Jasmine</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="birthday-canvas">
+    <div class="illustration">
+      <img
+        src="assets/image/cake-unscreen.gif"
+        class="illustration__cake"
+        data-modal-target="videoModal"
+        alt="Birthday cake"
+      />
+      <img
+        src="assets/image/balloons-unscreen.gif"
+        class="illustration__balloons"
+        alt="Colorful balloons"
+      />
+      <img
+        src="assets/image/mail-unscreen.gif"
+        class="illustration__mail"
+        alt="Birthday card envelope"
+        data-modal-target="messageModal"
+      />
+      <img
+        src="assets/image/present-unscreen.gif"
+        class="illustration__present"
+        alt="Birthday present"
+        data-modal-target="galleryModal"
+      />
+    </div>
+
+    <div class="photo-block">
+      <div class="photo-stack">
+        <div class="photo-card photo-card--front">
+          <img src="assets/image/pic1.jpg" alt="Jasmine photo 1" />
+        </div>
+        <div class="photo-card photo-card--back">
+          <img src="assets/image/pic2.jpg" alt="Jasmine photo 2" />
+        </div>
+      </div>
+      <p class="greeting-text" data-text="HAPPY BIRTHDAY JASMINE">
+        <span>H</span>
+        <span>A</span>
+        <span>P</span>
+        <span>P</span>
+        <span>Y</span>
+        <span>&nbsp;</span>
+        <span>B</span>
+        <span>I</span>
+        <span>R</span>
+        <span>T</span>
+        <span>H</span>
+        <span>D</span>
+        <span>A</span>
+        <span>Y</span>
+        <span>&nbsp;</span>
+        <span>J</span>
+        <span>A</span>
+        <span>S</span>
+        <span>M</span>
+        <span>I</span>
+        <span>N</span>
+        <span>E</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- Message modal (mail/envelope) -->
+  <div class="modal" id="messageModal" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__content modal__content--letter">
+      <button class="modal__close" type="button" data-modal-close>&times;</button>
+      <div class="letter">
+        <div class="letter__header">
+          <span class="letter__emoji">✉️</span>
+          <h2 class="modal__title">To Jasmine</h2>
+          <span class="letter__emoji">✏️</span>
+        </div>
+        <div class="letter__paper">
+          <div class="letter__paper-inner">
+            <div class="message-typing" id="messageText"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Video modal (cake) -->
+  <div class="modal" id="videoModal" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__content modal__content--video">
+      <button class="modal__close" type="button" data-modal-close>&times;</button>
+      <h2 class="modal__title">Birthday Video</h2>
+      <div class="video-wrapper">
+        <video id="birthdayVideo" class="modal-video" controls>
+          <source
+            src="assets/image/AQMoevf-J0mT1Y81G-2izlv76DDLmmYlNVsnvYAHLWXYa9CRKGPU1BhEadYEorhCnADftWIQS84n9fp-XgxQreTw (1).mp4"
+            type="video/mp4"
+          />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery modal (present) -->
+  <div class="modal" id="galleryModal" aria-hidden="true">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__content modal__content--wide">
+      <button class="modal__close" type="button" data-modal-close>&times;</button>
+      <h2 class="modal__title">Photo Gallery</h2>
+      <div class="gallery-tabs">
+        <button class="gallery-tab is-active" type="button" data-gallery-tab="all">All</button>
+        <button class="gallery-tab" type="button" data-gallery-tab="jasmine">Jasmine</button>
+        <button class="gallery-tab" type="button" data-gallery-tab="cats">Cats</button>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="jasmine">
+          <img src="assets/image/pic1.jpg" alt="Jasmine gallery photo 1" />
+        </div>
+        <div class="gallery-item" data-category="jasmine">
+          <img src="assets/image/pic2.jpg" alt="Jasmine gallery photo 2" />
+        </div>
+        <div class="gallery-item" data-category="jasmine">
+          <img src="assets/image/PIC 3.jpg" alt="Jasmine gallery photo 3" />
+        </div>
+        <div class="gallery-item" data-category="jasmine">
+          <img src="assets/image/PIC 4.jpg" alt="Jasmine gallery photo 4" />
+        </div>
+
+        <div class="gallery-item" data-category="cats">
+          <img src="assets/image/CAT2.jpg" alt="Cat photo 1" />
+        </div>
+        <div class="gallery-item" data-category="cats">
+          <img src="assets/image/CAT3.jpg" alt="Cat photo 2" />
+        </div>
+        <div class="gallery-item" data-category="cats">
+          <img src="assets/image/CAT4.jpg" alt="Cat photo 3" />
+        </div>
+        <div class="gallery-item" data-category="cats">
+          <img src="assets/image/CAT5.jpg" alt="Cat photo 4" />
+        </div>
+        <div class="gallery-item" data-category="cats">
+          <img src="assets/image/CAT6.jpg" alt="Cat photo 5" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/JS/app.js"></script>
+</body>
+</html>
